@@ -1,0 +1,2 @@
+2_EDA_Assignment/application_data.csv filter=lfs diff=lfs merge=lfs -text
+2_EDA_Assignment/previous_application.csv filter=lfs diff=lfs merge=lfs -text
